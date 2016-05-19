@@ -2,10 +2,10 @@
 
 `<!DOCTYPE html>`
 
-`<html lang="en">`
+`<html lang="en">` <- 호환성(언어)
 
 `<head>`
-`<meta charset="UTF-8">`
+`<meta charset="UTF-8">` <- 호환성(코드)
 
 `<title>Document</title>`
 
