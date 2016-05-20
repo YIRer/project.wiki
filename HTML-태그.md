@@ -75,6 +75,10 @@
 id태그 값이 같은 부분과 연결하는 기능. 만일 text로 된 input 이라면 해당 라벨영역을 클릭하면 자동으로 커서가 이동된다.
 **`<input>`**태그가 존재해야한다.
 
+사용예시
+
+`input type="radio" name="sex" id="man"><label for="man">남성</label>`
+
 ***
 
 **`<fieldset>`**
@@ -82,6 +86,10 @@ id태그 값이 같은 부분과 연결하는 기능. 만일 text로 된 input �
 비주얼적인 영역을 설정하는 기능. 해당 태그 안에는 반드시 `<legend>`태그가 들어가야한다.
 
 * **`<legend>`**  : 해당 영역의 제목이다.
+
+사용예시
+
+`<fieldset><legend>제목들</legend> <-필수항목</fieldset>`
 
 ***
 
