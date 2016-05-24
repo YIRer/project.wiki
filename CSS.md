@@ -8,6 +8,18 @@ CSS에서 사용 되는 태그들을 정리하였다. 기본적으로 CSS2 기�
 
 * 끝부분에**' ; '**로 끝났음을 표시
 
+div.box(div에서 class가 box인것)
+div .box (box 클래스인 div)
+
+**다중선택**
+
+해당 태그. 항목에 같은 값이 필요하면 ,로 연결한다.
+
+Ex)
+
+html,body {height:100%;}
+body {margin:0;}
+
 ***
 
 **line**
@@ -80,7 +92,130 @@ overflow: hiddnen;
 
 ***
 
+**boxmodel**
 
+박스형태 영역에 관한 속성들
 
+* **width** : 너비, block 속성의 태그 = 기본크기가 auto(나의 부모만큼의 크기),
 
+    * min-width(작아지는 최소값, 수치이상 넘어가면 자동으로 커짐)
+    * max-width(커지는 최대값, 수치이상 넘어가면 자동으로 여백이 생김)
+
+* **height** : 높이 auto(컨텐츠의 크기만큼의 크기)
+ 
+    * min-height(컨텐츠가 없어도 해당 수치만큼 표시, 늘어나면 자동으로 늘어남)
+    * max-height(컨텐츠 만큼 표시하다가 설정된 수치 이상 늘어나면 컨텐츠가 초과함)
+
+* **padding** : 안쪽 여백
+* **border** : 외곽선
+* **margin** : 바깥 여백, 위치잡는 용도가 아님
+
+**boxmodel 총 크기는 여백까지 포함한 모든 값**
+
+Ex)
+가로 너비 w 100 + pad 10*2 + border 1*2 + margin 20*2 = 162px
+
+**body는 기본적으로 8px씩 가짐**
+
+**부모를 결정하는 법** : 브라우저 > html > body > 태그들
+
+**%값과 auto의 차이**
+* % : 해당 %를 유지하면서 늘어남, 예를 들어 padding을 줄경우 '100% + padding값' 만큼 증가
+* auto : 부모 값에 맞춰서 비율이 늘거나 줄어듬, 예를 들어 padding을 줄경우 '(부모의 길이 - padding값)에서 남는 부분'으로 변경
+
+***
+
+**border**
+
+외곽선과 관련된 태그
+
+* border-top, left, right, bottom : 해당 부분만 표시
+
+        * -width :선 두께
+        * -color : 색
+        * -style:선 스타일
+* top, right, bottom, left : 1개 전체 적용, 2-3 : 안 적힌 부분은 대각선 위치에 적용
+
+Ex) 1px 5px 3px
+
+화면에 표시되는 출력 값 : Top 1px right 5px bottom 3px left  5px
+
+Ex2)
+  border-width:1px 2px 3px 4px;
+  border-color:red green blue orange;
+  border-style:solid dotted dashed double;
+
+화면에 표시되는 출력 값 :  TOP = 1px red solid, RIGHT = 2px green dotted, BOTTOM = 3px blue dashed, LEFT = 4px orange double
+
+**CSS3 기능**
+
+라운드가 들어간 사각형 OR 원만들기
+
+라운드 써클
+
+border-radius: 10px 20px 30px 40px;
+
+해당 부분의 값 만큼 라운드가 들어간다.
+
+50% = 원형
+
+***
+**margin**
+
+바깥 쪽 여백을 넣거나 줄이는 요소
+
+* margin : 0 auto; - 가운데 정렬로 보이게됨. border 처럼 대각선으로 적용, width값 기준으로 마진 값을 적용하기 때문에 가운데 정렬과는 다르다. (width값이 존재해야한다.)
+
+* margin- top, right, bottom, left : 해당 부분에 마진을 준다
+
+* margin 기본적으로 margin값이 상하로 겹쳐지면 겹치지만 한쪽의 특정값이 크면 그 값을 따라가고, 겹친다.
+
+참고 항목 : https://opentutorials.org/course/45/62
+
+***
+**padding**
+
+안 쪽 여백을 넣거나 줄이는 요소
+
+* 0 auto; 존재하지 않음
+
+* padding:; 기본적인 안쪽 여백 주기 
+* padding-top: ; 상단에 여백주기
+* padding-right: ; 우측에 여백주기
+* padding-bottom: ; 하단에 여백주기
+* padding-left: ; 좌측에 여백주기
+
+***
+**background**
+
+배경에 색이나 이미지와 관련된 요소
+
+**height 값이 배경을 보여주는 공간이므로, 이 값이 제대로 존재해야 페이지에 정상적으로 표시가 된다.**
+
+* background-image : 기본적으로 반복으로 출력.
+* background-color : 색추가
+* background-positon : 위치설정(이미지만가능)
+
+     * top center left right bottom, x,y축의 값, %값 이 들어감(음수, 상대값도 가능)
+
+     * background-position: center bottom 20px;
+       = bottom에서 20px 떨어진곳에서 중간에 위치
+
+* background-repeat : 반복설정, 기본적으로 반복해서 적용이 되기 때문에 따로 설정이 필요하다.
+     
+     * no-repeat 반복 x
+     * repeat-x : 가로로 반복
+     * repeat-y : 세로로 반복
+
+**CSS3**
+
+* background-size
+     
+     * cover : 가장 짧은 값에 포지션위치에 맞춰서 이미지를 배치
+     * contain : 가장 간 값에 포지션위치에 맞춰서 이미지를 배치
+
+* background-attachment : 백그라운드 고정
+
+     * fixed : 스크롤시에도 이미지가 고정
+     * local : 내용과 함께 일정 영역 스크롤
 
