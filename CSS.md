@@ -11,6 +11,15 @@ CSS에서 사용 되는 태그들을 정리하였다. 기본적으로 CSS2 기�
 div.box(div에서 class가 box인것)
 div .box (box 클래스인 div)
 
+* class 두개 줄때는 한칸띄고 입력,
+* class 이름은 숫자와 특수문자를 사용하면 안된다.
+* style 태그 안에서는 위에서부터 순차적으로 적용
+* `*` 모든 태그들에 적용
+
+dvi.*4
+`<div class=""></div>` class 속성을 가진 div 태그 4개생성
+
+
 **다중선택**
 
 해당 태그. 항목에 같은 값이 필요하면 ,로 연결한다.
@@ -147,7 +156,7 @@ Ex2)
 
 화면에 표시되는 출력 값 :  TOP = 1px red solid, RIGHT = 2px green dotted, BOTTOM = 3px blue dashed, LEFT = 4px orange double
 
-**CSS3 기능**
+**CSS3 border**
 
 라운드가 들어간 사각형 OR 원만들기
 
@@ -207,7 +216,7 @@ border-radius: 10px 20px 30px 40px;
      * repeat-x : 가로로 반복
      * repeat-y : 세로로 반복
 
-**CSS3**
+**CSS3 background**
 
 * background-size
      
@@ -219,4 +228,32 @@ border-radius: 10px 20px 30px 40px;
      * fixed : 스크롤시에도 이미지가 고정
      * local : 내용과 함께 일정 영역 스크롤
      * inline 태그로 해당 항목에 적용된 효과를 다르게하거나, 크기를 변경 할 수 있다.
+
+***
+
+**overflow**
+
+컨텐츠의 내용이 설정한 영역값을 초과 할 경우, 이를 보여주거나 숨기는 기능
+
+* hidden : 컨텐츠의 크기가 주어진 크기값(W,H값)이상이면 숨긴다.
+* visible : 기본 디폴트 상태, 컨텐츠의 크기가 주어진 크기값(W,H값) 이상이라도 보여줌
+
+W : 부모만큼의 값, H : 컨텐츠만큼의 값, height 값은 입력해 놓는게 좋음
+
+***
+**float**
+
+해당 속성이 들어간 태그를 Float상태로 만들어서 컨텐츠를 겹쳐 놓는 방법
+
+* float은 공중에 떠있다.
+* 위에 있는 엘리먼트에 영향을 주지 않기 때문에 순서를 잘 넣어야한다.
+* 컨텐츠가 float를 피해감
+* float 속한 위치를 잘 파악해야한다.
+
+left, right : 해당 방향으로 정렬
+
+***
+**Layout 만들기 예시**
+
+
 
