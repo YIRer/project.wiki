@@ -252,8 +252,10 @@ W : 부모만큼의 값, H : 컨텐츠만큼의 값, height 값은 입력해 놓
 
 left, right : 해당 방향으로 정렬
 
+[레이아웃 만들기 예시1](https://github.com/YIRer/project/blob/master/style_sheet/float4.html)
+[레이아웃 만들기 예시2](https://github.com/YIRer/project/tree/master/style_sheet/layout.html)
+
 ***
-**Layout 만들기 예시**
 
 
 
