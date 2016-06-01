@@ -257,5 +257,102 @@ left, right : 해당 방향으로 정렬
 
 ***
 
+**outline 아웃라인**
+outline: 1px red solid;
+
+선택한 항목의 외곽선을 보여주는 기능이다. 따라서 border와는 다르게 크기나 margin, padding 등에 영향을 주지 않음 
+
+***
+
+margin:0 auto; 가운데 정렬
+
+***
+
+**clear 클리어**
+
+float와 관련있는 속성,
+
+clear:left,right,both 속성 부여가 가능
+
+left,right = 좌,우 값중 가장 높이 값이 큰 요소를 기준으로 배열
+both = 두 값중에 가장 긴 요소를 기준으로 배열. 시작지점이 해당 요소가 기준이 아니다. 공간을 주려면 마진을 요소에 줄 것.
+
+***
+*list-style:none; 리스트 앞에 붙은 것들을 안보이게함
+
+***
+**display 웹 페이지 상에서 태그가 표현되는 형식을 설정**
 
 
+
+
+
+
+
+**말줄임기능 적용**
+overflow:hidden; white-space:nowrap; text-overflow:ellipsis;
+hidden 한 부분에 말줄임표 
+
+**캐스케이딩**
+
+아이디 선택 : #
+클래스 : .
+
+https://opentutorials.org/course/45/7
+
+아이디> 클래스> 태그 순으로 적용
+
+태그를 합칠 경우 클래스 대신 적용 가능
+
+아이디 태그는 모든 경우에서도 최상위 순위로 적용
+
+But, Body(부모..?)스타알이 가장 최우선적으로 적용됨
+
+태그안에 !important를 넣으면 어떤 경우에도 최우선으로 적용함
+
+***
+`*` 모든 태그를 선택, 성능저하 유발
+
+원하는 태그에 스타일을 줄 경우, 따로 잡아서 수정해야함.
+
+**css2**
+
+자식 선택자
+
+띄어쓰기로 구분
+
+> : 조건이 있는 경우 하위안에 모든 경우를 선택
+
+`ul>li` : ul안에 모든 li에 적용
+`ul>li p` : ul안에 있는 li중 모든 p 태그에 적용
+
+***
+**next 선택자**
+
++ : 앞에서 선택한 선택자 다음을 선택함
+
+Ex) .menu+li
+
+`div.*3>div. =`
+
+`<div class=""><div class=""><div><div>`
+
+`<div class=""><div class=""><div><div>`
+
+`<div class=""><div class=""><div><div>`
+
+`,` : 동시 선택
+`~` : .menu~li : 해당 요소를 제외한 모든 요소를 선택
+
+***
+**속성 선택자**
+
+`a[title="갑"]{border:1px red solid;}` : a 태그중에 title 속성 값이 "갑"인 태그에 border값을 적용
+
+class="color-model"
+
+[class^="color-"] : class 중 color-로 시작하는 모든 속성
+
+[class$="model"] : class 중 model로 끝나는 모든 속성
+
+[class*="text"] : class 중 text가 포함되는 모슨 속성 선택
